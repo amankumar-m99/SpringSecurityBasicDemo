@@ -1,4 +1,6 @@
-package indeedcoder.springbasicsecuritydemo.entity;
+package indeedcoder.springsecuritybasicdemo.entity;
+
+import java.util.Date;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -7,8 +9,9 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class Person {
+public class Order {
 
 	private Integer id;
 	private String name;
+	private Date date;
 }

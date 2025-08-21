@@ -1,4 +1,4 @@
-package indeedcoder.springbasicsecuritydemo.service;
+package indeedcoder.springsecuritybasicdemo.service;
 
 import java.util.Optional;
 
@@ -9,8 +9,8 @@ import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 
-import indeedcoder.springbasicsecuritydemo.entity.Person;
-import indeedcoder.springbasicsecuritydemo.repository.PersonRepository;
+import indeedcoder.springsecuritybasicdemo.entity.Person;
+import indeedcoder.springsecuritybasicdemo.repository.PersonRepository;
 
 @Service
 public class CustomUserDetailsService implements UserDetailsService {

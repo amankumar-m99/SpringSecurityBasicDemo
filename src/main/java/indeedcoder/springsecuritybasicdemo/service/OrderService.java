@@ -1,4 +1,4 @@
-package indeedcoder.springbasicsecuritydemo.service;
+package indeedcoder.springsecuritybasicdemo.service;
 
 import java.util.Date;
 import java.util.List;
@@ -6,8 +6,8 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import indeedcoder.springbasicsecuritydemo.entity.Order;
-import indeedcoder.springbasicsecuritydemo.repository.OrderRepository;
+import indeedcoder.springsecuritybasicdemo.entity.Order;
+import indeedcoder.springsecuritybasicdemo.repository.OrderRepository;
 
 @Service
 public class OrderService {

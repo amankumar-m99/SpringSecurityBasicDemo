@@ -1,4 +1,4 @@
-package indeedcoder.springbasicsecuritydemo.controller;
+package indeedcoder.springsecuritybasicdemo.controller;
 
 import java.util.List;
 
@@ -10,8 +10,8 @@ import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import indeedcoder.springbasicsecuritydemo.entity.Person;
-import indeedcoder.springbasicsecuritydemo.service.PersonService;
+import indeedcoder.springsecuritybasicdemo.entity.Person;
+import indeedcoder.springsecuritybasicdemo.service.PersonService;
 
 @RequestMapping("/person")
 @RestController

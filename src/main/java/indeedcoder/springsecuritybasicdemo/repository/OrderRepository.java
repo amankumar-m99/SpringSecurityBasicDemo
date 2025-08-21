@@ -1,4 +1,4 @@
-package indeedcoder.springbasicsecuritydemo.repository;
+package indeedcoder.springsecuritybasicdemo.repository;
 
 import java.util.HashMap;
 import java.util.List;
@@ -6,7 +6,7 @@ import java.util.Optional;
 
 import org.springframework.stereotype.Component;
 
-import indeedcoder.springbasicsecuritydemo.entity.Order;
+import indeedcoder.springsecuritybasicdemo.entity.Order;
 
 @Component
 public class OrderRepository extends HashMap<Integer, Order> {

@@ -1,12 +1,12 @@
-package indeedcoder.springbasicsecuritydemo.service;
+package indeedcoder.springsecuritybasicdemo.service;
 
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import indeedcoder.springbasicsecuritydemo.entity.Person;
-import indeedcoder.springbasicsecuritydemo.repository.PersonRepository;
+import indeedcoder.springsecuritybasicdemo.entity.Person;
+import indeedcoder.springsecuritybasicdemo.repository.PersonRepository;
 
 @Service
 public class PersonService {

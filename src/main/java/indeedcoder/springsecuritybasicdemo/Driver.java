@@ -1,4 +1,4 @@
-package indeedcoder.springbasicsecuritydemo;
+package indeedcoder.springsecuritybasicdemo;
 
 import java.util.Date;
 
@@ -6,10 +6,10 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
-import indeedcoder.springbasicsecuritydemo.entity.Order;
-import indeedcoder.springbasicsecuritydemo.entity.Person;
-import indeedcoder.springbasicsecuritydemo.service.OrderService;
-import indeedcoder.springbasicsecuritydemo.service.PersonService;
+import indeedcoder.springsecuritybasicdemo.entity.Order;
+import indeedcoder.springsecuritybasicdemo.entity.Person;
+import indeedcoder.springsecuritybasicdemo.service.OrderService;
+import indeedcoder.springsecuritybasicdemo.service.PersonService;
 
 @Component
 public class Driver implements CommandLineRunner{
